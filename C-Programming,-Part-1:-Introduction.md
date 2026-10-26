@@ -9,7 +9,7 @@
 * [C for C++/Java Programmers](http://www.ccs.neu.edu/course/com3620/parent/C-for-Java-C++/c-for-c++-alt.html)
 * [C Tutorial by Brian Kernighan](http://www.lysator.liu.se/c/bwk-tutor.html)
 * [c faq](http://c-faq.com/)
-* [C Bootcamp](http://gribblelab.org/CBootCamp/index.html)
+* [C Bootcamp](https://gribblelab.org/teaching/CBootCamp/)
 * [C/C++ function reference](http://www.cplusplus.com/reference/clibrary/)
 * [gdb (Gnu debugger) tutorial](http://www.unknownroad.com/rtfm/gdbtut/gdbtoc.html) Tip: run gdb with the "-tui" command line argument to get a full-screen version of the debugger.
 * Add your favorite resources here
